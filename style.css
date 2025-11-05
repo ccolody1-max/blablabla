@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+  background: #f7f8fb;
+  color: #0f1724;
+  line-height: 1.5;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.site-header {
+  background: white;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 0;
+}
+.brand {
+  font-weight: 700;
+  color: #2563eb;
+  font-size: 18px;
+  text-decoration: none;
+}
+.hero {
+  padding: 48px 0;
+  background: linear-gradient(180deg, rgba(37, 99, 235, 0.06), transparent);
+}
+.hero-inner {
+  text-align: left;
+}
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: clamp(24px, 3vw, 35px);
+}
+.lead {
+  color: #6b7280;
+  margin: 0 0 16px;
+}
+.features {
+  padding: 32px 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(15, 23, 36, 0.04);
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+}
+.card-icon {
+  font-size: 29px;
+  color: #10b981;
+}
+
+.about {
+  padding: 16px 0;
+}
+
+.contact {
+  padding: 32px 0 64px 0;
+}
+.contact-static {
+  display: block;
+  max-width: 540px;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+}
+.contact-static .field {
+  margin-bottom: 13px;
+}
+.fieldlabel {
+  font-weight: 600;
+  color: #6b7280;
+}
+.fieldvalue {
+  margin-top: 4px;
+}
+
+label {
+  font-size: 14px;
+  color: #6b7280;
+}
+input,
+textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #e6e9ef;
+  font-size: 16px;
+}
+input:focus,
+textarea:focus {
+  outline: 3px solid rgba(16, 185, 129, 0.12);
+  border-color: #10b981;
+}
+.text-center {
+  text-align: center;
+}
